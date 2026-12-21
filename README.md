@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/henrikuisma/henrikuisma/main/header.svg?v=3" alt="Henri GitHub Profile Header" width="100%" />
+  <img src="./header.svg" alt="Henri GitHub Profile Header" width="100%" />
 </div>
-
 <br />
 
 <div align="center">
